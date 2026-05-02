@@ -1,0 +1,14 @@
+# This is a template file.
+# Rename this to application.properties and fill in your local details.
+
+spring.application.name=spring-boot
+
+# Database Connection
+spring.datasource.url=jdbc:mysql://localhost:3306/YOUR_DATABASE_NAME
+spring.datasource.username=YOUR_USERNAME
+spring.datasource.password=YOUR_PASSWORD
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# JPA/Hibernate settings (if needed)
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
